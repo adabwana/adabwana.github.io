@@ -7,8 +7,8 @@
   [:a.btn.btn-sm.btn-outline-primary {:href href :target "_blank"}
    [:i.bi.bi-box-arrow-up-right.me-2] label])
 
-(defn contact-info [{:keys [email github linkedin]}]
-  [:div.mt-4.d-flex.justify-content-center.align-items-center
+(defn contact-info [{:keys [email github linkedin youtube]}]
+  [:div.mt-4.d-flex.justify-content-center.align-items-center.flex-wrap
    [:a.text-decoration-none {:href (str "mailto:" email)}
     [:i.bi.bi-envelope.me-2]
     email]
@@ -19,7 +19,11 @@
    [:span.mx-3 "|"]
    [:a.text-decoration-none {:href linkedin}
     [:i.bi.bi-linkedin.me-2]
-    "LinkedIn"]])
+    "LinkedIn"]
+   [:span.mx-3 "|"]
+   [:a.text-decoration-none {:href youtube :target "_blank"}
+    [:i.bi.bi-youtube.me-2]
+    "YouTube"]])
 
 (defn research-interests [interests]
   [:div.card.mb-4

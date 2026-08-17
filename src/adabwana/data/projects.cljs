@@ -3,11 +3,18 @@
   Mirrors the resume workspace's atoms/projects/.")
 
 (def projects
-  [{:title "Tract-Level Crime Forecasting with Prophet"
+  [{:title "Book Analyses to YouTube Audiobooks"
+    :period "Nov 2025 – Present"
+    :organization "Personal"
+    :url "https://www.youtube.com/@adabwana1253"
+    :spotlight true
+    :details ["Converts source books into structured Typst forensic summaries under OKF guidelines (section shape, proportionality, and voice)"
+             "Renders Typst summaries to MP3 audiobooks with speech extracted from the Typst source (edge-tts)"
+             "Packages cover art plus audio into YouTube-ready MP4s for the @adabwana1253 channel"]}
+   {:title "Tract-Level Crime Forecasting with Prophet"
     :period "Spring 2025"
     :organization "Bowling Green State University"
     :url "https://gitlab.com/j.salvo/tract-level-crime-forecasting"
-    :spotlight true
     :details ["Implemented Meta's Prophet across six crime categories and 90+ Toledo census tracts on 500K+ records (~85% accuracy in project evaluation), capturing seasonality and holiday effects"
              "Paired forecasts with automated ETL and an interactive Shiny surface for practitioner exploration"
              "Presented neighborhood-level forecasting methods and policy implications at ACJS 2025"]}

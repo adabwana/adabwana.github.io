@@ -21,7 +21,7 @@
          [:a.nav-link {:href href} label]])]]]])
 
 (defn footer []
-  (let [{:keys [email github linkedin]} contact/contact]
+  (let [{:keys [email github linkedin youtube]} contact/contact]
     [:footer.bg-light.py-4.mt-5
      [:div.container
       [:div.row
@@ -33,7 +33,9 @@
          [:a.btn.btn-link {:href github}
           [:i.bi.bi-github]]
          [:a.btn.btn-link {:href linkedin}
-          [:i.bi.bi-linkedin]]]]]]]))
+          [:i.bi.bi-linkedin]]
+         [:a.btn.btn-link {:href youtube :target "_blank"}
+          [:i.bi.bi-youtube]]]]]]]))
 
 (defn layout [links page]
   [:div
