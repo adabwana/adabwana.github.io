@@ -4,6 +4,15 @@ Single source of truth for the `/hms-student-highlights` page. Mirrors the
 published classroom updates verbatim. The `:student-highlights` data map in
 `data.cljs` will group by **year → trimester → entries**.
 
+## 2026-27 · Trimester 1 (Web Design course)
+
+| Class | Students | Overview | URL |
+|-------|----------|----------|-----|
+| A (winner) | Farrell | Archive Culture — stylish dark-themed showcase exploring Balenciaga (complete with an interactive SVG shoe lab), Chrome Hearts, Nike Basketball, luxury streetwear crossover, and concept cafés | https://26-27-t1-a1-e155d5.gitlab.io/ |
+| A (runner-up) | Liam | Local Eats — welcoming guide to hidden-gem New Hampshire eateries (Cookies Diner, River Bend, and The Kitchen on River Road) with clean navigation, image credits, and popular dish lists | https://26-27-t1-a2-d5e758.gitlab.io/ |
+| D (winner) | Yalexis | History of Baseball — multi-era tour spanning the Old Era, Steroid Era, and Modern Era featuring iconic players from Satchel Paige and Josh Gibson to Shohei Ohtani | https://26-27-t1-d1-c11971.gitlab.io/ |
+| D (runner-up) | Avery | My Favorite Dogs — dog-breed showcase highlighting Golden Retrievers, Pugs, and Labradors with breed histories, personalities, and a top-ten list | https://26-27-t1-d2-df2278.gitlab.io/ |
+
 ## 2025-26 · Trimester 1 (Web Design unit — 7th graders)
 
 | Class | Students | Overview | URL |

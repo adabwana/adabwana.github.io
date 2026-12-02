@@ -4,7 +4,25 @@
 
 (def student-highlights
   {"Hudson Memorial School"
-   {:2025-26
+   {:2026-27
+    {:trimester-1
+     [{:class "A (winner)"
+       :students ["Farrell"]
+       :overview "Archive Culture — stylish dark-themed showcase exploring Balenciaga (complete with an interactive SVG shoe lab), Chrome Hearts, Nike Basketball, luxury streetwear crossover, and concept cafés"
+       :url "https://26-27-t1-a1-e155d5.gitlab.io/"}
+      {:class "A (runner-up)"
+       :students ["Liam"]
+       :overview "Local Eats — welcoming guide to hidden-gem New Hampshire eateries (Cookies Diner, River Bend, and The Kitchen on River Road) with clean navigation, image credits, and popular dish lists"
+       :url "https://26-27-t1-a2-d5e758.gitlab.io/"}
+      {:class "D (winner)"
+       :students ["Yalexis"]
+       :overview "History of Baseball — multi-era tour spanning the Old Era, Steroid Era, and Modern Era featuring iconic players from Satchel Paige and Josh Gibson to Shohei Ohtani"
+       :url "https://26-27-t1-d1-c11971.gitlab.io/"}
+      {:class "D (runner-up)"
+       :students ["Avery"]
+       :overview "My Favorite Dogs — dog-breed showcase highlighting Golden Retrievers, Pugs, and Labradors with breed histories, personalities, and a top-ten list"
+       :url "https://26-27-t1-d2-df2278.gitlab.io/"}]}
+    :2025-26
     {:trimester-1
      [{:class "A"
        :students ["Bradley" "Jamison"]
