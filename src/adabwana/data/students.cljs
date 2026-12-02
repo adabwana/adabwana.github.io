@@ -15,7 +15,7 @@
        :overview "Local Eats — welcoming guide to hidden-gem New Hampshire eateries (Cookies Diner, River Bend, and The Kitchen on River Road) with clean navigation, image credits, and popular dish lists"
        :url "https://26-27-t1-a2-d5e758.gitlab.io/"}
       {:class "D (winner)"
-       :students ["Yalexis"]
+       :students ["YaLexis"]
        :overview "History of Baseball — multi-era tour spanning the Old Era, Steroid Era, and Modern Era featuring iconic players from Satchel Paige and Josh Gibson to Shohei Ohtani"
        :url "https://26-27-t1-d1-c11971.gitlab.io/"}
       {:class "D (runner-up)"
